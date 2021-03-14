@@ -1,4 +1,4 @@
-[[Au sommaire]] > [[Configuration-système]] > Redémarrer le serveur
+[[Au sommaire|Home]] > [[Configuration-système]] > Redémarrer le serveur
 
 <pre>
 # Login root
