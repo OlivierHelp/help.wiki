@@ -6,7 +6,7 @@ Vous avez besoin de paramétrer votre messagerie pour ajouter un compte en plus.
 * Le mot se passe
 * Le serveur Imap: ssl0.ovh.net (si vos mails sont chez OVH)
 * Le serveur SMTP: ssl0.ovh.net (si vos mails sont chez OVH)
-Pour plus information, il existe des guides chez OVH.
+Pour plus information, il existe des [guides chez OVH](https://docs.ovh.com/fr/emails/).
 
 # Avec le web d'OVH
 Vous avez besoin de paramétrer votre messagerie pour ajouter un compte en plus. Pour cela, vous devez connaître:
