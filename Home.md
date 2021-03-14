@@ -8,3 +8,4 @@
 * [[Configuration système|Configuration système]]
 * [[Configuration outils|Configuration outils]]
 * [[Bugs|Bugs]]
+* [[Autres liens|Autres liens]]
