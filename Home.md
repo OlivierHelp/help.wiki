@@ -2,6 +2,8 @@
 
 ## Je viens de recevoir mon nic-handle
 * [[Que faire avec ?|Nic-handle: Que faire avec ?]]
+* [[Mes services chez OVH|Nic-handle: Que faire avec ?]]
+* [[Contacter OVH|Nic-handle: Que faire avec ?]]
 
 
 ## Je suis administrateur
