@@ -7,5 +7,6 @@ Le nic-handle est l'identifiant nécessaire pour communiquer avec OVH. Par servi
 * Téléphonie
 * ...
 
+# Quels usages ?
 * [[Accéder à mes services chez OVH]]
 * [[Contacter le support OVH]]
