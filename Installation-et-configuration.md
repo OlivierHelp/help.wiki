@@ -1,4 +1,4 @@
-[[Au sommaire|Home]] > Virtualmin 
+[[Au sommaire|Home]] > [[Configuration-système]] > Virtualmin 
 
 # Necessaire 
 * VPS ou Serveur avec CentOS 7 64 bits
