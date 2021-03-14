@@ -2,7 +2,7 @@
 
 # Releases systèmes 
 ## OVH et Plesk 
-* [[Plesk: Installation et configuration|Installation et configuration depuis Plesk 12.x sous Centos]]
+* [[Plesk 12: Installation et configuration|Installation et configuration depuis Plesk 12.x sous Centos]]
 * [[Plesk 17: Installation et configuration|Installation et configuration depuis Plesk 17.x sous Debian]]
 * [[Plesk 17: Installation et configuration sur Public Cloud|Installation et configuration depuis Plesk 17.x sous Debian sur Public Cloud]]
 * [[Plesk: Les erreurs|Les erreurs]]
