@@ -1,7 +1,7 @@
 [[Au sommaire|Home]] > Autres liens
 
 # Génération de données 
-* [Mockaroo|https://mockaroo.com/profile/new]
+* [[Mockaroo|https://mockaroo.com/profile/new]]
 
 # Outils #
 ### Analyse statique / code 
