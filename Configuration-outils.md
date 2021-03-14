@@ -1,7 +1,7 @@
 [[Au sommaire|Home]] > Configuration outils
 
 # Wordpress 
-* [[Wordpress|Configuration]]
+* [[Wordpress|Wordpress]]
 
 # Configuration  MX
 * [[Mails MX plan OVH sur Iphone|MX plan OVH sur Iphone]]
