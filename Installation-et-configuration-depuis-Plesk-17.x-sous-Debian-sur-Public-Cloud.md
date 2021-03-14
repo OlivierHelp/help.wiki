@@ -1,4 +1,4 @@
-[[Au sommaire]] > Plesk > Installation et configuration sur Public Cloud
+[[Au sommaire|Home]] > Plesk > Installation et configuration sur Public Cloud
 # Necessaire 
 * Un serveur Public Cloud OVH avec Plesk 17.x sur Debian
 * Une license Plesk (une license d'évaluation 10 jour est gratuite)
