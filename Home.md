@@ -6,6 +6,7 @@
 * [[Contacter OVH|Nic-handle: Que faire avec ?]]
 * [[Changer l'adresse mail de mon nic handle]]
 * [[Configurer mes mails|https://docs.ovh.com/fr/emails/]]
+* [[Lire les mails du nic-handle]]
 
 
 ## Je suis administrateur
