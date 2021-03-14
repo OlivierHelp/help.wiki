@@ -1,4 +1,4 @@
-[[Au sommaire|Home]] > Plesk > Installation et configuration
+[[Au sommaire|Home]] > [[Configuration-système]] > Plesk 12
 # Necessaire 
 * Un serveur ou un VPS avec Plesk 12 ou 12.5 sur Centos
 Note: Attention l'installation Plesk par défaut d'un VPS (chez OVH) n'est pas correcte car pas dans la bonne locale. Pour obtenir une installation correcte, il faut demander une réinstallatino de son VPS.
