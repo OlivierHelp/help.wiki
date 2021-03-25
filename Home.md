@@ -1,5 +1,9 @@
 # Bienvenu sur cette page d'aide
 
+## Le nic-handle OVH
+* [[A quoi ça sert ?]]
+* [[Comment en créer un]]
+
 ## Je viens de recevoir mon nic-handle
 * [[Que faire avec ?|Nic-handle: Que faire avec ?]]
 * [[Mes services chez OVH|Nic-handle: Que faire avec ?]]
