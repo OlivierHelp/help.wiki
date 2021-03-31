@@ -19,7 +19,7 @@ Pour se simplifier la vie (oublier un renouvellement) et/ou se protéger du phis
 
 Note: Si vous ne voulez pas être embêté par la date de la carte bleu, choisissez "Compte bancaire" pour un paiement par prélèvement.
 
-### Activer le renouvellement automatique
+### Activer le renouvellement automatique d'un service
 Une fois que vous avez un moyen de paiement défini, vous pouvez activer le renouvellement automatique
 * Dans le manager
 * Clic sur votre nom en haut à droite de la page pour faire apparaitre un menu sur la droite de la page
