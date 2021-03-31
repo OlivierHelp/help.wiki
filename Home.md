@@ -12,6 +12,10 @@
 * [[Configurer mes mails|https://docs.ovh.com/fr/emails/]]
 * [[Lire les mails du nic-handle]]
 
+## Je reçois des relances d'OVH
+* [[Est-ce vraiment une relance authentique (phising)]]
+* [[Comment se protéger du phising ?|Mettre en place le prélèvement automatique]]
+* [[Mettre en place le prélèvement automatique]]
 
 ## Je suis administrateur
 * [[Configuration système|Configuration système]]
