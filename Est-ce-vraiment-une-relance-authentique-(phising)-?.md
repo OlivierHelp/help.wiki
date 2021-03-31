@@ -29,3 +29,5 @@ L'autre solution c'est de regarder l'état de vos services dans le manager et si
 * Clic sur le nom de domaine concerné
 * => Dans la section "Abonnement", il y a la date d'expiration. Avec le bouton circulaire ..., vous pouvez renouveler le service.
 
+## Comment réduire les risques
+* [[Mettre en place le prélèvement automatique]]
