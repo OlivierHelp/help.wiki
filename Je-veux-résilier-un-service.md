@@ -17,7 +17,7 @@
 * Clic sur le cercle avec ... correspondant au service
 * Clic sur "résilier"
 
-**Note: La résiliation d'un all-dom** n'entraine pas forcément la résiliation des noms de domaine. Il est préférable de contacter le support OVH lors de la résiliation d'un all-dom ou d'un nom de domaine figurant dans un all-dom.
+**Note: La résiliation d'un all-dom** n'entraine pas forcément la résiliation des noms de domaine. Il est préférable de [[Contacter le support OVH|contacter le support OVH]] lors de la résiliation d'un all-dom ou d'un nom de domaine figurant dans un all-dom.
 
 ## Résilier via le menu "web cloud"
 * Clic sur "web cloud" dans le menu du haut
