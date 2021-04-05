@@ -17,6 +17,11 @@
 * [[Comment se protéger du phising ?|Mettre en place le prélèvement automatique]]
 * [[Mettre en place le prélèvement automatique]]
 
+## Concernant mes services
+* [[Je veux booster mon hébergement]]
+* [[Je veux renouveler un de mes services]]
+* [[Je veux résilier un service]]
+
 ## Je suis administrateur
 * [[Configuration système|Configuration système]]
 * [[Configuration outils|Configuration outils]]
