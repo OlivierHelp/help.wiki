@@ -8,7 +8,7 @@
 * Aller sur [ovh.com](https://ovh.com)
 * Clic sur "Mon compte client" en haut de la page
 * Saisir votre nic-handle et votre mot de passe
-* => Vous êtes connectés, vous avez 3 manières
+* => Vous êtes connectés, vous avez deux manières
 
 ## Résilier via la liste des services
 * Clic sur votre nom en haut à droite de la page pour faire apparaitre un menu sur la droite de la page
