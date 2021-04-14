@@ -18,6 +18,7 @@
 * [[Mettre en place le prélèvement automatique]]
 
 ## Concernant mes services
+* [[Effectuer une sauvegarde de mon hébergement]]
 * [[Je veux booster mon hébergement]]
 * [[Je veux renouveler un de mes services]]
 * [[Je veux résilier un service]]
