@@ -25,4 +25,15 @@ Note: Si vous avez beaucoup de photos, cela peut prendre du temps.
 * Clic sur "Mon compte client" en haut de la page
 * Saisir votre nic-handle et votre mot de passe
 * Clic sur le "web cloud"
+* Clic sur "Hébergements" dans le menu de gauche
+* Clic sur le nom de votre hébergement
+* Clic sur "Bases de données"
+
+Pour chacune des bases de données différentes (voir colonne "Nom de base"), on va prendre la plus récente. 
+
+* Clic sur le petit crayon situé dans la colonne "Sauvegardes"
+* Clic sur le cercle avec ... de la sauvegarde la plus récente.
+* Choisir "Télécharger"
+* Choisir "Enregistrer dans un fichier"
+* Libre à vous de placer le fichier de sauvegarde de la base où vous souhaitez sur votre ordinateur.
 
